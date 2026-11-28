@@ -99,15 +99,15 @@ we also compare the memory with rules written without experience and with advice
 environment, and we repeat the comparison over pools built by the same pipeline.</p>
 
 <figure>
-  <a href="static/img/method_example.png"><div class="frame"><img src="static/img/method_example.png" alt="Three rows, one per text placed in the prompt slot: a distilled rule, its matched control about gardening, and advice written for another task. A with-and-without comparison gives only the net effect T for the first row. SkillRC adds the content value R, the reading effect I and the contrast with other-task advice."></div></a>
-  <figcaption>Each row is one text placed in the same prompt slot. A with-and-without comparison
-  reports one contrast, the net effect <em>T</em>. SkillRC adds the content value <em>R</em>, the
-  reading effect <em>I</em> and the contrast with advice written for another task. All contrasts are
-  differences in mean task success.</figcaption>
+  <a href="static/img/method_example.svg"><div class="frame"><img src="static/img/method_example.svg" alt="Two panels. Left: one prompt slot under three conditions, empty, a matched control about gardening, and the distilled memory; the reading effect I is control minus no memory, the content value R is memory minus control, and the net effect T is their sum. Right: bar chart of T, I and R with 95% intervals for four local readers on ALFWorld."></div></a>
+  <figcaption>Left: the same prompt slot holds nothing, a matched control or the distilled memory,
+  which splits the net effect <em>T</em> into a reading effect <em>I</em> and a content value
+  <em>R</em>. Right: pooled estimates of the three quantities for four local readers on ALFWorld, in
+  points of success with 95% intervals.</figcaption>
 </figure>
 
 <figure>
-  <a href="static/img/method_overview.png"><div class="frame"><img src="static/img/method_overview.png" alt="Two panels. Prepare: successful trajectories are subsampled with three seeds, distilled into replicate memory pools, and each pool gets a matched control from a control builder that replaces the rule body, keeps the order and matches the tokens; comparison texts are generic rules and other-task advice. Use: a prompt slot holds the memory, the control, nothing or a comparison text; one frozen reader runs the tasks; the contrasts T, I and R are computed and R is pooled over replicate pools for each reader."></div></a>
+  <a href="static/img/method_overview.svg"><div class="frame"><img src="static/img/method_overview.svg" alt="Two panels. Prepare: successful trajectories are subsampled with three seeds, distilled into replicate memory pools, and each pool gets a matched control from a control builder that replaces the rule body, keeps the order and matches the tokens; comparison texts are generic rules and other-task advice. Use: a prompt slot holds the memory, the control, nothing or a comparison text; one frozen reader runs the tasks; the contrasts T, I and R are computed and R is pooled over replicate pools for each reader."></div></a>
   <figcaption>SkillRC prepares paired texts, then runs one frozen reader with one prompt slot varied.
   Each memory pool gets a matched control with the same items, order and token count, and the content
   value <em>R</em> is pooled over replicate pools built by the same pipeline.
